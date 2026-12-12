@@ -1,0 +1,1164 @@
+{
+ "collected": "2026-12-10",
+ "rate": {
+  "dzd_per_usd": 255,
+  "date": "2026-12-05",
+  "source": "https://en.le360.ma/world/algeria-the-dinar-keeps-falling-and-the-food-bill-keeps-rising_7UNX6D2PQRHWJBTH3XOSABN5F4"
+ },
+ "offers": [
+  {
+   "product": "Netflix",
+   "category": "ترفيه",
+   "seller": "BST PRO",
+   "price_dzd": 1000,
+   "months": null,
+   "type": "1 écran بكود PIN أو 5 profils (من 1000 إلى 4500 دج)",
+   "platform": "متجر إلكتروني",
+   "url": "https://bsttvpro.com/produit/abonnement-netflix-algerie-officiel/",
+   "checked": "2026-12-09",
+   "note": "أرخص سعر معروض، المدة غير مذكورة"
+  },
+  {
+   "product": "Netflix",
+   "category": "ترفيه",
+   "seller": "بائع غير مسمّى (إعلان Ouedkniss)",
+   "price_dzd": 1000,
+   "months": 1,
+   "type": "2 écrans HD شخصي",
+   "platform": "Ouedkniss",
+   "url": "https://shop.fibladi.com/fr/sports-velos-et-loisirs/netflix-12-mois-officiel--algerie/www.ouedkniss.com-30537893.htm",
+   "checked": "2026-12-09",
+   "note": "تاريخ الإعلان غير معروف"
+  },
+  {
+   "product": "Netflix",
+   "category": "ترفيه",
+   "seller": "بائع غير مسمّى (إعلان Ouedkniss)",
+   "price_dzd": 3000,
+   "months": 3,
+   "type": "4 écrans، 5 profils، 4K",
+   "platform": "Ouedkniss",
+   "url": "https://shop.fibladi.com/fr/sports-velos-et-loisirs/netflix-12-mois-officiel--algerie/www.ouedkniss.com-30537893.htm",
+   "checked": "2026-12-09",
+   "note": "تاريخ الإعلان غير معروف"
+  },
+  {
+   "product": "Netflix",
+   "category": "ترفيه",
+   "seller": "بائع غير مسمّى (إعلان Ouedkniss)",
+   "price_dzd": 7000,
+   "months": 12,
+   "type": "4 écrans، 5 profils، 4K",
+   "platform": "Ouedkniss",
+   "url": "https://shop.fibladi.com/fr/sports-velos-et-loisirs/netflix-12-mois-officiel--algerie/www.ouedkniss.com-30537893.htm",
+   "checked": "2026-12-09",
+   "note": "تاريخ الإعلان غير معروف"
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "BST PRO",
+   "price_dzd": 6500,
+   "months": 1,
+   "type": "حساب خاص",
+   "platform": "متجر إلكتروني",
+   "url": "https://bsttvpro.com/produit/abonnement-chatgpt-plus-officiel-algerie/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "DzKeys Store",
+   "price_dzd": 5600,
+   "months": 1,
+   "type": "على حسابك",
+   "platform": "متجر إلكتروني",
+   "url": "https://dzkeys.store/product/chatgpt-plus-1-month/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "Dzaitec",
+   "price_dzd": 8100,
+   "months": 3,
+   "type": "فردي",
+   "platform": "متجر إلكتروني",
+   "url": "https://www.dzaitec.com/produit/chatgpt-plus-3-mois-individuel/",
+   "checked": "2026-12-09",
+   "note": "بعد خصم 10%"
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "إعلان Ouedkniss (الجزائر وسط)",
+   "price_dzd": 2990,
+   "months": 1,
+   "type": "على حسابك",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/offres-abonnements-chatgpt-plus-premium-dans-votre-compte-1-mois-alger-centre-algerie-d58044453",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "إعلان Ouedkniss (الجزائر وسط) - 800 دج",
+   "price_dzd": 800,
+   "months": null,
+   "type": "غير معروف",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/sim-cards-subscription-chatgpt-plus-sure-votre-compte-en-stock-garantie-totale-alger-centre-algeria-d53099279?lang=en",
+   "checked": "2026-12-09",
+   "note": "سعر منخفض جدًا، المدة غير مذكورة في النتيجة"
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "TK Store DZ",
+   "price_dzd": 500,
+   "months": null,
+   "type": "غير معروف",
+   "platform": "متجر إلكتروني",
+   "url": "https://tkstoredz.com/product/get-premium-ai-access-in-algeria-fast-reliable-tk-store-dz/",
+   "checked": "2026-12-09",
+   "note": "من 500 إلى 800 دج حسب الخيار، المدة غير واضحة"
+  },
+  {
+   "product": "ChatGPT Plus",
+   "category": "AI",
+   "seller": "Alpha DZ (أرخص خيار)",
+   "price_dzd": 1785,
+   "months": null,
+   "type": "خاص/مشترك",
+   "platform": "متجر إلكتروني",
+   "url": "https://alphadz.com/product/chatgpt-plus/?lang=fr",
+   "checked": "2026-12-09",
+   "note": "النطاق من 1785 إلى 6902 دج حسب الخيار، المدة غير واضحة"
+  },
+  {
+   "product": "Spotify Premium",
+   "category": "ترفيه",
+   "seller": "BST PRO",
+   "price_dzd": 4000,
+   "months": 6,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://bsttvpro.com/produit/spotify-premium/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Spotify Premium",
+   "category": "ترفيه",
+   "seller": "BST PRO",
+   "price_dzd": 7000,
+   "months": 12,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://bsttvpro.com/produit/spotify-premium/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Canva Pro",
+   "category": "تصميم",
+   "seller": "DzKeys Store",
+   "price_dzd": 1500,
+   "months": 12,
+   "type": "على حسابك الشخصي",
+   "platform": "متجر إلكتروني",
+   "url": "https://dzkeys.store/product/canva-pro/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Canva Pro",
+   "category": "تصميم",
+   "seller": "Khedma Digital",
+   "price_dzd": 900,
+   "months": null,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://www.khedmadigital.com/store",
+   "checked": "2026-12-09",
+   "note": "من 900 إلى 2400 دج حسب الخيار، المدة غير واضحة"
+  },
+  {
+   "product": "Claude Pro",
+   "category": "AI",
+   "seller": "CBO TechZone",
+   "price_dzd": 6500,
+   "months": 1,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://cbotechzone.com/fr/c/produits-numeriques-et-abonnements",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Claude Pro",
+   "category": "AI",
+   "seller": "Black & Yellow Agency",
+   "price_dzd": 8000,
+   "months": 1,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://blackandyellow.agency/vente-abonnement-chagpt-claude-en-algerie/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Claude Pro",
+   "category": "AI",
+   "seller": "إعلان Ouedkniss (باب الزوار)",
+   "price_dzd": 28000,
+   "months": 12,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.dz/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D9%88-%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-claude-ai-pro-abonnement-12-mois-garantie-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-d57242550?lang=en",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Claude Pro",
+   "category": "AI",
+   "seller": "DigiStore",
+   "price_dzd": 7200,
+   "months": null,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://digistores.online/product/claude-pro",
+   "checked": "2026-12-09",
+   "note": "يبدأ من 7200 دج، المدة غير واضحة"
+  },
+  {
+   "product": "Gemini Pro (Google AI Pro)",
+   "category": "AI",
+   "seller": "BST PRO",
+   "price_dzd": 6500,
+   "months": 1,
+   "type": "حساب Google خاص",
+   "platform": "متجر إلكتروني",
+   "url": "https://bsttvpro.com/produit/abonnement-gemini-pro-algerie/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Gemini Pro (Google AI Pro)",
+   "category": "AI",
+   "seller": "إعلان Ouedkniss (باب الزوار)",
+   "price_dzd": 1000,
+   "months": null,
+   "type": "5 TB تخزين",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/logiciels-abonnements-google-ai-pro-1-mois-gemini-38-nano-banana-veo-31-5-tb-bab-ezzouar-alger-algerie-d57626106?lang=fr",
+   "checked": "2026-12-09",
+   "note": "العنوان يقول 18 شهر والرابط يقول 1 شهر؛ المدة غير مؤكدة"
+  },
+  {
+   "product": "Gemini Pro (Google AI Pro)",
+   "category": "AI",
+   "seller": "DigiStore",
+   "price_dzd": 600,
+   "months": null,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://digistores.online/product/google-gemini-advanced",
+   "checked": "2026-12-09",
+   "note": "يبدأ من 600 دج، المدة غير واضحة"
+  },
+  {
+   "product": "Xbox Game Pass Ultimate",
+   "category": "ألعاب",
+   "seller": "إعلان Ouedkniss (الحراش)",
+   "price_dzd": 2600,
+   "months": 1,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/jeux-videos-xbox-game-pass-ultimate-essential-el-harrach-alger-algerie-d51837885?lang=fr",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Xbox Game Pass Ultimate",
+   "category": "ألعاب",
+   "seller": "إعلان Ouedkniss (الحراش)",
+   "price_dzd": 5000,
+   "months": 3,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/jeux-videos-xbox-game-pass-ultimate-essential-el-harrach-alger-algerie-d51837885?lang=fr",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Xbox Game Pass Ultimate",
+   "category": "ألعاب",
+   "seller": "Game Shop DZ",
+   "price_dzd": 3700,
+   "months": null,
+   "type": "",
+   "platform": "متجر إلكتروني",
+   "url": "https://gameshopdz.com/shop/product/xbox-game-pass-ultimate",
+   "checked": "2026-12-09",
+   "note": "يبدأ من 3700 دج، المدة غير واضحة"
+  },
+  {
+   "product": "Xbox Game Pass Ultimate",
+   "category": "ألعاب",
+   "seller": "Snake Games DZ",
+   "price_dzd": 20500,
+   "months": 12,
+   "type": "رسمي، حساب رئيسي",
+   "platform": "متجر إلكتروني",
+   "url": "https://www.snake-gamesdz.com/categorie-produit/abonnements/xbox-game-pass/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "PlayStation Plus",
+   "category": "ألعاب",
+   "seller": "إعلان Ouedkniss",
+   "price_dzd": 3500,
+   "months": 12,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/playstation-abonnement-plus-12-mois-alger-centre-algerie-d24185641?lang=fr",
+   "checked": "2026-12-09",
+   "note": "الإعلان قديم غالبًا"
+  },
+  {
+   "product": "PlayStation Plus",
+   "category": "ألعاب",
+   "seller": "Snake Games DZ",
+   "price_dzd": 4300,
+   "months": 1,
+   "type": "Premium، حساب رئيسي",
+   "platform": "متجر إلكتروني",
+   "url": "https://www.snake-gamesdz.com/categorie-produit/abonnements/playstation-plus-abonnements/",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "PlayStation Plus",
+   "category": "ألعاب",
+   "seller": "Select Game Store",
+   "price_dzd": 20500,
+   "months": 12,
+   "type": "Essential، بطاقة حساب فرنسي",
+   "platform": "متجر إلكتروني",
+   "url": "https://www.selectgamedz.com/product-page/carte-abonnement-playstation-plus-essential-12-mois-compte-fran%C3%A7ais",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "PlayStation Plus",
+   "category": "ألعاب",
+   "seller": "Select Game Store",
+   "price_dzd": 10900,
+   "months": 3,
+   "type": "Essential، بطاقة حساب فرنسي",
+   "platform": "متجر إلكتروني",
+   "url": "https://www.selectgamedz.com/product-page/carte-abonnement-playstation-plus-essential-3-mois-compte-fran%C3%A7ais",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "PC DZ (البليدة)",
+   "months": 1,
+   "type": "1 profil موبايل",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/22056/pc-dz/annonce/55415284",
+   "checked": "2026-12-09",
+   "note": "",
+   "price_dzd": 650
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "PC DZ (البليدة)",
+   "months": 3,
+   "type": "1 profil موبايل",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/22056/pc-dz/annonce/55415284",
+   "checked": "2026-12-09",
+   "note": "",
+   "price_dzd": 1800
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "PC DZ (البليدة)",
+   "months": 12,
+   "type": "حساب كامل 4 profils موبايل",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/22056/pc-dz/annonce/55415284",
+   "checked": "2026-12-09",
+   "note": "",
+   "price_dzd": 7000
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "PC DZ (البليدة)",
+   "months": 12,
+   "type": "حساب كامل TV",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/22056/pc-dz/annonce/55415284",
+   "checked": "2026-12-09",
+   "note": "بعد تخفيض 30%",
+   "price_dzd": 9500
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "Alpha Digital (بئر خادم)",
+   "months": 1,
+   "type": "1 écran",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/servers-subscriptions-abonnement-shahid-vip-1mois-1-ecran-birkhadem-alger-algeria-d48077917",
+   "checked": "2026-12-09",
+   "note": "",
+   "price_dzd": 1000
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "Buffget",
+   "months": 3,
+   "type": "(DZA)",
+   "platform": "متجر إلكتروني",
+   "url": "https://buffget.com/fr/goods/shahid-vip-algeria",
+   "checked": "2026-12-09",
+   "note": "متجر دولي، السعر بعد خصم 20%",
+   "price_usd": 12.3
+  },
+  {
+   "product": "Shahid VIP",
+   "category": "ترفيه",
+   "seller": "Buffget",
+   "months": 12,
+   "type": "(DZA)",
+   "platform": "متجر إلكتروني",
+   "url": "https://buffget.com/fr/goods/shahid-vip-algeria",
+   "checked": "2026-12-09",
+   "note": "متجر دولي، السعر بعد خصم 20%",
+   "price_usd": 39.33
+  },
+  {
+   "product": "IPTV - Iron TV",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": 12,
+   "type": "Iron TV Pro / Max",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/13832/alpha-digital/annonce/53895440",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة",
+   "price_dzd": 3000
+  },
+  {
+   "product": "IPTV - LynX",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": null,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/8922/sat-center/annonce/54025592",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة، المدة غير مذكورة",
+   "price_dzd": 400
+  },
+  {
+   "product": "Disney+",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": 1,
+   "type": "1 écran",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/30580/licb/annonce/48077917",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة",
+   "price_dzd": 1000
+  },
+  {
+   "product": "Disney+",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": null,
+   "type": "Premium",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/13832/alpha-digital/annonce/48078040",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة، المدة غير مذكورة",
+   "price_dzd": 500
+  },
+  {
+   "product": "Prime Video",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": null,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/13832/alpha-digital/annonce/48077917",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة، المدة غير مذكورة",
+   "price_dzd": 500
+  },
+  {
+   "product": "beIN CONNECT",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": 3,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/13832/alpha-digital/annonce/53895440",
+   "checked": "2026-12-09",
+   "note": "الإعلان باسم beIN Sports PREMIUM، ضمن إعلانات مماثلة في هذه الصفحة",
+   "price_dzd": 10500
+  },
+  {
+   "product": "beIN CONNECT",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": 6,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/13832/alpha-digital/annonce/53895440",
+   "checked": "2026-12-09",
+   "note": "الإعلان باسم beIN Sports PREMIUM، ضمن إعلانات مماثلة في هذه الصفحة",
+   "price_dzd": 19500
+  },
+  {
+   "product": "beIN CONNECT",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": 12,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/13832/alpha-digital/annonce/53895440",
+   "checked": "2026-12-09",
+   "note": "الإعلان باسم beIN Sports PREMIUM، ضمن إعلانات مماثلة في هذه الصفحة",
+   "price_dzd": 36000
+  },
+  {
+   "product": "Spotify Premium",
+   "category": "ترفيه",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "months": 12,
+   "type": "بدون إعلانات",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/servers-subscriptions-abonnement-shahid-vip-1mois-1-ecran-birkhadem-alger-algeria-d48077917",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة",
+   "price_dzd": 10000
+  },
+  {
+   "product": "YouTube Premium",
+   "category": "ترفيه",
+   "seller": "Hanootecom (باب الزوار)",
+   "price_dzd": 3000,
+   "months": 3,
+   "type": "على حسابك أو حساب منشأ",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/28102/hanootecom/annonce/47183510",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "YouTube Premium",
+   "category": "ترفيه",
+   "seller": "Hanootecom (باب الزوار)",
+   "price_dzd": 5000,
+   "months": 6,
+   "type": "على حسابك أو حساب منشأ",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/28102/hanootecom/annonce/47183510",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "YouTube Premium",
+   "category": "ترفيه",
+   "seller": "Hanootecom (باب الزوار)",
+   "price_dzd": 8000,
+   "months": 12,
+   "type": "على حسابك أو حساب منشأ",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/28102/hanootecom/annonce/47183510",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "CapCut Pro",
+   "category": "تصميم",
+   "seller": "Digideel",
+   "price_dzd": 500,
+   "months": 1,
+   "type": "رسمي، شخصي",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/24916/digideelcom/annonce/53720237?lang=en",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "CapCut Pro",
+   "category": "تصميم",
+   "seller": "Tech Prestige / Ottshop",
+   "price_dzd": 1200,
+   "months": 1,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/37073/tech-prestige/annonce/56171083",
+   "checked": "2026-12-09",
+   "note": "تاريخ الإعلان 23/06/2026"
+  },
+  {
+   "product": "Microsoft Office Key",
+   "category": "برامج",
+   "seller": "Dzaitec",
+   "price_dzd": 1800,
+   "months": null,
+   "type": "Office 2024 Pro Plus",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/?lang=fr",
+   "checked": "2026-12-09",
+   "note": "مفتاح مدى الحياة"
+  },
+  {
+   "product": "Microsoft Office Key",
+   "category": "برامج",
+   "seller": "Dzaitec",
+   "price_dzd": 1200,
+   "months": null,
+   "type": "Office 2021 Pro Plus",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/?lang=fr",
+   "checked": "2026-12-09",
+   "note": "مفتاح مدى الحياة"
+  },
+  {
+   "product": "Microsoft Office Key",
+   "category": "برامج",
+   "seller": "Dzaitec",
+   "price_dzd": 6000,
+   "months": 12,
+   "type": "Microsoft 365، 5 أجهزة، OneDrive 1 TB",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/?lang=fr",
+   "checked": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Canva Pro",
+   "category": "تصميم",
+   "seller": "Riad Hyperhytec",
+   "price_dzd": 1000,
+   "months": 12,
+   "type": "",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/4374/riad-hyperhytec/annonce/56732921",
+   "checked": "2026-12-09",
+   "note": "ضمن إعلانات مماثلة في هذه الصفحة"
+  },
+  {
+   "product": "Gemini Pro (Google AI Pro)",
+   "category": "AI",
+   "seller": "Riad Hyperhytec",
+   "price_dzd": 999,
+   "months": 12,
+   "type": "حساب Premium",
+   "platform": "Ouedkniss",
+   "url": "https://www.ouedkniss.com/store/4374/riad-hyperhytec/annonce/56732921",
+   "checked": "2026-12-09",
+   "note": "سعر منخفض جدًا، تأكد منه قبل الاعتماد عليه"
+  },
+  {
+   "product": "Adobe Creative Cloud",
+   "seller": "Dzaitec",
+   "price_dzd": 5000,
+   "months": 1,
+   "type": "رسمي",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/accueil?lang=en",
+   "platform": "Ouedkniss",
+   "note": "",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "Adobe Creative Cloud",
+   "seller": "Dzaitec",
+   "price_dzd": 13500,
+   "months": 3,
+   "type": "رسمي",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/accueil?lang=en",
+   "platform": "Ouedkniss",
+   "note": "",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "Adobe Creative Cloud",
+   "seller": "Dzaitec",
+   "price_dzd": 24000,
+   "months": 6,
+   "type": "رسمي",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/accueil?lang=en",
+   "note": "السعر يتغيّر بين الصفحات (24000 إلى 26000)",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "Adobe Creative Cloud",
+   "seller": "Dzaitec",
+   "price_dzd": 42000,
+   "months": 12,
+   "type": "رسمي",
+   "url": "https://www.ouedkniss.com/store/28837/dzaitec/accueil?lang=en",
+   "note": "السعر يتغيّر بين الصفحات (42000 إلى 45000)",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "Adobe Creative Cloud",
+   "seller": "Ottshop",
+   "price_dzd": 8000,
+   "months": 12,
+   "type": "ضمان وتدعم سنة",
+   "url": "https://www.ouedkniss.com/store/30352/ottshop/annonce/51073588",
+   "note": "ظهر ضمن إعلانات مماثلة في هذه الصفحة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "Adobe Creative Cloud",
+   "seller": "PC27",
+   "price_dzd": 899,
+   "months": null,
+   "type": "InDesign وتطبيقات Adobe",
+   "url": "https://www.ouedkniss.com/store/18293/pc27/annonce/48269065?lang=fr",
+   "note": "المدة غير مذكورة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "Claude Pro",
+   "seller": "Elite Computer",
+   "price_dzd": 65000,
+   "months": null,
+   "type": "رسمي، تفعيل سريع مع فاتورة",
+   "url": "https://www.ouedkniss.com/store/27469/elite-computer/annonce/50691613",
+   "note": "ظهر ضمن إعلانات مماثلة، المدة غير مذكورة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "AI"
+  },
+  {
+   "product": "Perplexity Pro",
+   "seller": "Orange Telecom (DigitalDZtrade)",
+   "price_dzd": 16999,
+   "months": 12,
+   "type": "حساب خاص، ضمان 12 شهر",
+   "url": "https://www.ouedkniss.com/store/15230/orange-telecom/annonce/52454293",
+   "note": "تاريخ الإعلان 06/06/2026",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "AI"
+  },
+  {
+   "product": "NordVPN",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 15400,
+   "months": 12,
+   "type": "رسمي، 10 أجهزة",
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة في هذه الصفحة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "برامج"
+  },
+  {
+   "product": "Canva Pro",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 700,
+   "months": 36,
+   "type": "3 سنوات",
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة في هذه الصفحة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "تصميم"
+  },
+  {
+   "product": "IPTV - Iron TV",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 2800,
+   "months": 12,
+   "type": "Iron TV Pro",
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة في هذه الصفحة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "ترفيه"
+  },
+  {
+   "product": "IPTV - LynX",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 2500,
+   "months": null,
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة، المدة غير مذكورة",
+   "platform": "Ouedkniss",
+   "type": "",
+   "checked": "2026-12-10",
+   "category": "ترفيه"
+  },
+  {
+   "product": "Shahid VIP",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 6000,
+   "months": 12,
+   "type": "5 écrans",
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة في هذه الصفحة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "ترفيه"
+  },
+  {
+   "product": "TOD",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 9000,
+   "months": null,
+   "type": "رسمي",
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة، المدة غير مذكورة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "ترفيه"
+  },
+  {
+   "product": "Netflix",
+   "seller": "بائع Ouedkniss (غير مسمّى)",
+   "price_dzd": 11000,
+   "months": 12,
+   "type": "global رسمي",
+   "url": "https://www.ouedkniss.com/store/12085/netcomputer/annonce/53816126?lang=fr",
+   "note": "ظهر ضمن إعلانات مماثلة في هذه الصفحة",
+   "platform": "Ouedkniss",
+   "checked": "2026-12-10",
+   "category": "ترفيه"
+  }
+ ],
+ "products": [
+  {
+   "name": "Shahid VIP",
+   "category": "ترفيه"
+  },
+  {
+   "name": "IPTV - LynX",
+   "category": "ترفيه"
+  },
+  {
+   "name": "IPTV - Iron TV",
+   "category": "ترفيه"
+  },
+  {
+   "name": "beIN CONNECT",
+   "category": "ترفيه"
+  },
+  {
+   "name": "TOD",
+   "category": "ترفيه"
+  },
+  {
+   "name": "Disney+",
+   "category": "ترفيه"
+  },
+  {
+   "name": "Prime Video",
+   "category": "ترفيه"
+  },
+  {
+   "name": "YouTube Premium",
+   "category": "ترفيه"
+  },
+  {
+   "name": "CapCut Pro",
+   "category": "تصميم"
+  },
+  {
+   "name": "Adobe Creative Cloud",
+   "category": "تصميم"
+  },
+  {
+   "name": "Perplexity Pro",
+   "category": "AI"
+  },
+  {
+   "name": "Microsoft Office Key",
+   "category": "برامج"
+  },
+  {
+   "name": "NordVPN",
+   "category": "برامج"
+  }
+ ],
+ "estimates": {
+  "Netflix": [
+   {
+    "t": "حساب فردي (profil)",
+    "lo": 3,
+    "hi": 4,
+    "u": "للشهر"
+   },
+   {
+    "t": "حساب كامل",
+    "lo": 10,
+    "hi": 14,
+    "u": "للشهر"
+   }
+  ],
+  "IPTV - LynX": [
+   {
+    "t": "",
+    "lo": 6,
+    "hi": 18,
+    "u": "للعام"
+   }
+  ],
+  "IPTV - Iron TV": [
+   {
+    "t": "",
+    "lo": 6,
+    "hi": 18,
+    "u": "للعام"
+   }
+  ],
+  "Shahid VIP": [
+   {
+    "t": "Series",
+    "lo": 2,
+    "hi": 3.5,
+    "u": "للشهر"
+   },
+   {
+    "t": "Sport",
+    "lo": 6,
+    "hi": 10,
+    "u": "للشهر"
+   }
+  ],
+  "beIN CONNECT": [
+   {
+    "t": "",
+    "lo": 10,
+    "hi": 16,
+    "u": "للشهر"
+   }
+  ],
+  "TOD": [
+   {
+    "t": "",
+    "lo": 10,
+    "hi": 16,
+    "u": "للشهر"
+   }
+  ],
+  "Disney+": [
+   {
+    "t": "",
+    "lo": 2.5,
+    "hi": 4,
+    "u": "للشهر"
+   }
+  ],
+  "Prime Video": [
+   {
+    "t": "",
+    "lo": 2.5,
+    "hi": 4,
+    "u": "للشهر"
+   }
+  ],
+  "YouTube Premium": [
+   {
+    "t": "",
+    "lo": 3.5,
+    "hi": 6,
+    "u": "للشهر"
+   }
+  ],
+  "Spotify Premium": [
+   {
+    "t": "",
+    "lo": 3.5,
+    "hi": 6,
+    "u": "للشهر"
+   }
+  ],
+  "Canva Pro": [
+   {
+    "t": "",
+    "lo": 1.5,
+    "hi": 3.5,
+    "u": "للعام أو مدى الحياة"
+   }
+  ],
+  "CapCut Pro": [
+   {
+    "t": "مشترك",
+    "lo": 3.5,
+    "hi": 5,
+    "u": "للشهر"
+   },
+   {
+    "t": "خاص",
+    "lo": 7.5,
+    "hi": 10,
+    "u": "للشهر"
+   }
+  ],
+  "Adobe Creative Cloud": [
+   {
+    "t": "Photoshop + Premiere",
+    "lo": 10,
+    "hi": 18,
+    "u": "للشهر"
+   }
+  ],
+  "ChatGPT Plus": [
+   {
+    "t": "مشترك",
+    "lo": 5,
+    "hi": 7.5,
+    "u": "للشهر"
+   },
+   {
+    "t": "خاص",
+    "lo": 11,
+    "hi": 18,
+    "u": "للشهر"
+   }
+  ],
+  "Claude Pro": [
+   {
+    "t": "",
+    "lo": 10,
+    "hi": 18,
+    "u": "للشهر"
+   }
+  ],
+  "Gemini Pro (Google AI Pro)": [
+   {
+    "t": "Gemini Advanced",
+    "lo": 8,
+    "hi": 14,
+    "u": "لـ 3 أشهر أو للعام"
+   }
+  ],
+  "Perplexity Pro": [
+   {
+    "t": "",
+    "lo": 8,
+    "hi": 15,
+    "u": "للشهر أو للعام"
+   }
+  ],
+  "Microsoft Office Key": [
+   {
+    "t": "",
+    "lo": 5,
+    "hi": 10,
+    "u": "مدى الحياة"
+   }
+  ],
+  "NordVPN": [
+   {
+    "t": "",
+    "lo": 2,
+    "hi": 6,
+    "u": "للشهر أو لـ 3 أشهر"
+   },
+   {
+    "t": "اشتراك سنوي",
+    "lo": 10,
+    "hi": 16,
+    "u": "للعام"
+   }
+  ]
+ },
+ "removed": [
+  "Adobe After Effects",
+  "Adobe Illustrator",
+  "Adobe Photoshop",
+  "Adobe Premiere Pro",
+  "Anghami Plus",
+  "Apple Music",
+  "Apple iTunes Gift Cards",
+  "Avast",
+  "Bitdefender",
+  "COD Points",
+  "ChatGPT Team",
+  "Coursera",
+  "Crunchyroll",
+  "CyberGhost",
+  "Design Packs",
+  "Discord Nitro",
+  "Duolingo Super",
+  "E-books",
+  "EA Play",
+  "ESET NOD32",
+  "ElevenLabs",
+  "Envato Elements",
+  "Excel & Google Sheets Templates",
+  "ExpressVPN",
+  "FC Points",
+  "Free Fire Diamonds",
+  "Freepik Premium",
+  "Google One",
+  "Google Play Gift Cards",
+  "Grammarly",
+  "HMA VPN",
+  "IPTV - Atlas Pro",
+  "IPTV - Cobra",
+  "IPTV - Crystal",
+  "IPTV - Dino",
+  "InShot Pro",
+  "Kaspersky",
+  "Lightroom Presets",
+  "Midjourney",
+  "Notion Templates",
+  "OSN+",
+  "Offline Gaming Accounts",
+  "PUBG UC",
+  "Paysera Virtual Card",
+  "Picsart Gold",
+  "QuillBot",
+  "Razer Gold",
+  "RedotPay Virtual Card",
+  "Remini Pro",
+  "Roblox Robux",
+  "SMM Services (Followers, Likes, Views)",
+  "Skillshare",
+  "Steam Gift Cards",
+  "Surfshark",
+  "Ubisoft+",
+  "Udemy",
+  "VN",
+  "Valorant Points",
+  "Virtual Numbers",
+  "Windows 10/11 Pro Key",
+  "Wise Virtual Card",
+  "iCloud+"
+ ]
+}
